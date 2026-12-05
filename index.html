@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YEONU | Vintage Clothing</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <!-- 헤더 -->
+    <header>
+        <a href="index.html" class="logo">YEONU</a>
+
+        <!-- 모바일 햄버거 메뉴 -->
+        <button id="hamburger" type="button" aria-label="메뉴 열기" aria-controls="menu" aria-expanded="false">☰</button>
+        <nav id="menu" class="menu">
+            <a href="index.html">HOME</a>
+            <a href="product.html">SHOP</a>
+            <a href="cart.html">
+                CART <span id="cart-count">0</span>
+            </a>
+            <a href="index.html#contact">CONTACT</a>
+        </nav>
+    </header>
+
+    <!-- 메인 배너 -->
+    <main>
+        <section class="main-banner">
+            <h1>Find Your<br>Vintage Mood</h1>
+            <p>Discover timeless pieces for your everyday style.</p>
+            <a href="product.html">SHOP NOW</a>
+        </section>
+
+        <!-- 브랜드 소개 -->
+        <section class="about">
+            <h2>About YEONU</h2>
+            <p>
+                YEONU는 시간이 지나도 변하지 않는 빈티지의 매력을
+                소개하는 온라인 셀렉트 숍입니다. <br>
+                특별한 분위기와 자연스러운 멋을 가진 아이템을 만나보세요.
+            </p>
+        </section>
+
+        <!-- 신상품 -->
+        <section class="new-arrivals">
+            <h2>New Arrivals</h2>
+
+            <div class="product-card">
+                <a href="product.html">
+                    <span class="product-label new">NEW</span>
+                    <img src="images/clothes1.jpg" alt="Vintage Leather Jacket">
+                    <h3>Vintage Leather Jacket</h3>
+                    <p>89,000원</p>
+                </a>
+            </div>
+
+            <div class="product-card">
+                <a href="product.html">
+                    <span class="product-label best">BEST</span>
+                    <img src="images/clothes2.jpg" alt="Retro Knit">
+                    <h3>Retro Knit</h3>
+                    <p>45,000원</p>
+                </a>
+            </div>
+
+            <div class="product-card">
+                <a href="product.html">
+                    <span class="product-label sale">SALE</span>
+                    <img src="images/clothes3.jpg" alt="Vintage Denim">
+                    <h3>Vintage Denim</h3>
+                    <p><s class="old-price">69,000원</s> <strong>59,000원</strong></p>
+                </a>
+            </div>
+        </section>
+        <!-- 문의사항 입력 영역 -->
+        <section class="contact" id="contact">
+            <h2>Contact Us</h2>
+            <p>상품 및 쇼핑몰에 대한 문의사항을 남겨주세요.</p>
+            <form id="contact-form">
+                <label for="contact-name">이름</label>
+                <input id="contact-name" name="name" required>
+                <label for="contact-email">이메일</label>
+                <input id="contact-email" name="email" type="email" placeholder="you@example.com" required>
+                <label for="contact-message">문의 내용</label>
+                <textarea id="contact-message" name="message" rows="5" maxlength="200" required></textarea>
+                <p id="text-count">0 / 200</p>
+                <button type="submit">SEND MESSAGE</button>
+                <p id="contact-status" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <!-- 푸터 -->
+    <footer>
+        <h2>YEONU</h2>
+        <p>Timeless Vintage, Everyday Style.</p>
+        <p>© 2026 YEONU. All rights reserved.</p>
+        <!-- 실제 깃허브 저장소 주소로 변경 -->
+        <p class="github-link">GitHub: <a href="https://github.com/your-id/yeonu" target="_blank" rel="noopener noreferrer">https://github.com/your-id/yeonu</a></p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOP | YEONU</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <!-- 헤더 -->
+    <header>
+        <a href="index.html" class="logo">YEONU</a>
+
+        <!-- 모바일 햄버거 메뉴 -->
+        <button id="hamburger" type="button" aria-label="메뉴 열기" aria-controls="menu" aria-expanded="false">☰</button>
+        <nav id="menu" class="menu">
+            <a href="index.html">HOME</a>
+            <a href="product.html">SHOP</a>
+            <a href="cart.html">
+                CART <span id="cart-count">0</span>
+            </a>
+            <a href="index.html#contact">CONTACT</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 페이지 제목 -->
+        <section class="shop-title">
+            <h1>Our Collection</h1>
+            <p>Vintage pieces selected for you.</p>
+        </section>
+
+        <!-- 상품 목록 -->
+        <section class="shop-products">
+
+            <div class="product-card">
+                <a href="product.html">
+                    <span class="product-label new">NEW</span>
+                    <img src="images/clothes1.jpg" alt="Vintage Leather Jacket">
+                </a>
+                <h3>Vintage Leather Jacket</h3>
+                <p>89,000원</p>
+                <button class="add-cart"
+                    data-id="1"
+                    data-name="Vintage Leather Jacket"
+                    data-price="89000">
+                    ADD TO CART
+                </button>
+            </div>
+
+            <div class="product-card">
+                <a href="product.html">
+                    <span class="product-label best">BEST</span>
+                    <img src="images/clothes2.jpg" alt="Retro Knit">
+                </a>
+                <h3>Retro Knit</h3>
+                <p>45,000원</p>
+                <button class="add-cart"
+                    data-id="2"
+                    data-name="Retro Knit"
+                    data-price="45000">
+                    ADD TO CART
+                </button>
+            </div>
+
+            <div class="product-card">
+                <a href="product.html">
+                    <span class="product-label sale">SALE</span>
+                    <img src="images/clothes3.jpg" alt="Vintage Denim">
+                </a>
+                <h3>Vintage Denim</h3>
+                <p><s class="old-price">69,000원</s> <strong>59,000원</strong></p>
+                <button class="add-cart"
+                    data-id="3"
+                    data-name="Vintage Denim"
+                    data-price="59000">
+                    ADD TO CART
+                </button>
+            </div>
+
+            <div class="product-card">
+                <a href="product.html">
+                    <img src="images/clothes4.jpg" alt="Vintage Shirt">
+                </a>
+                <h3>Vintage Shirt</h3>
+                <p>39,000원</p>
+                <button class="add-cart"
+                    data-id="4"
+                    data-name="Vintage Shirt"
+                    data-price="39000">
+                    ADD TO CART
+                </button>
+            </div>
+
+            <div class="product-card">
+                <a href="product.html">
+                    <img src="images/clothes5.jpg" alt="Retro Cardigan">
+                </a>
+                <h3>Retro Cardigan</h3>
+                <p>52,000원</p>
+                <button class="add-cart"
+                    data-id="5"
+                    data-name="Retro Cardigan"
+                    data-price="52000">
+                    ADD TO CART
+                </button>
+            </div>
+
+            <div class="product-card">
+                <a href="product.html">
+                    <img src="images/clothes6.jpg" alt="Vintage Skirt">
+                </a>
+                <h3>Vintage Skirt</h3>
+                <p>42,000원</p>
+                <button class="add-cart"
+                    data-id="6"
+                    data-name="Vintage Skirt"
+                    data-price="42000">
+                    ADD TO CART
+                </button>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- 푸터 -->
+    <footer>
+        <h2>YEONU</h2>
+        <p>Timeless Vintage, Everyday Style.</p>
+        <p>© 2026 YEONU. All rights reserved.</p>
+        <!-- 실제 깃허브 저장소 주소로 변경 -->
+        <p class="github-link">GitHub: <a href="https://github.com/your-id/yeonu" target="_blank" rel="noopener noreferrer">https://github.com/your-id/yeonu</a></p>
+    </footer>
+
+</body>
+</html>

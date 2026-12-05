@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CART | YEONU</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <!-- 헤더 -->
+    <header>
+        <a href="index.html" class="logo">YEONU</a>
+
+        <!-- 모바일 햄버거 메뉴 -->
+        <button id="hamburger" type="button" aria-label="메뉴 열기" aria-controls="menu" aria-expanded="false">☰</button>
+        <nav id="menu" class="menu">
+            <a href="index.html">HOME</a>
+            <a href="product.html">SHOP</a>
+            <a href="cart.html">
+                CART <span id="cart-count">0</span>
+            </a>
+            <a href="index.html#contact">CONTACT</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="cart-section">
+
+            <h1>Shopping Cart</h1>
+
+            <!-- JavaScript가 상품을 생성하는 영역 -->
+            <div id="cart-items"></div>
+
+            <!-- 총금액 -->
+            <div class="cart-summary">
+                <p>
+                    TOTAL:
+                    <span id="cart-total">0원</span>
+                </p>
+
+                <button type="button" id="clear-cart">
+                    CLEAR CART
+                </button>
+            </div>
+
+            <!-- 쇼핑 계속하기 -->
+            <a href="product.html">CONTINUE SHOPPING</a>
+
+        </section>
+    </main>
+
+    <!-- 푸터 -->
+    <footer>
+        <h2>YEONU</h2>
+        <p>Timeless Vintage, Everyday Style.</p>
+        <p>© 2026 YEONU. All rights reserved.</p>
+        <!-- 실제 깃허브 저장소 주소로 변경 -->
+        <p class="github-link">GitHub: <a href="https://github.com/your-id/yeonu" target="_blank" rel="noopener noreferrer">https://github.com/your-id/yeonu</a></p>
+    </footer>
+
+</body>
+</html>
